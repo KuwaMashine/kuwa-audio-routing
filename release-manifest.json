@@ -1,0 +1,31 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK Audio Send 0.4.amxd",
+      "name": "Kuwa Audio Send 0.4.amxd",
+      "title": "Audio Send",
+      "slug": "audio-routing",
+      "group": "core",
+      "published_before_sha256": "079ba8cb91e656bd60dc48a65248dd2500ba5727729386eba1fc3e413c126748",
+      "sha256": "5fa5d59dfba09d830ef3a5e81d29a98086916334a16a211807420aa47219883c",
+      "bytes": 48772,
+      "repository": "kuwa-audio-routing",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    },
+    {
+      "old": "EMUK Audio Receive 0.4.amxd",
+      "name": "Kuwa Audio Receive 0.4.amxd",
+      "title": "Audio Receive",
+      "slug": "audio-routing",
+      "group": "core",
+      "published_before_sha256": "1acb8d3e99e6a9fa773b326b164bf9083fc0860fa3f841a1e2b09da6e35ea940",
+      "sha256": "aac712f03c531db54880019792af22f23827bed64998303b5051fcf621101eb8",
+      "bytes": 56168,
+      "repository": "kuwa-audio-routing",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}

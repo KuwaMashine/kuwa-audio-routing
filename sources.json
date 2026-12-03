@@ -1,0 +1,10 @@
+{
+  "Kuwa Audio Receive 0.4.amxd": [
+    "kuwa-audio_receive-control-ui3.js",
+    "kuwa-audio_receive-ui3.js"
+  ],
+  "Kuwa Audio Send 0.4.amxd": [
+    "kuwa-audio_send-control-ui3.js",
+    "kuwa-audio_send-ui3.js"
+  ]
+}
